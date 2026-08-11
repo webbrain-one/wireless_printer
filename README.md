@@ -1,3 +1,5 @@
+
+
 # wireless_printer
 A Python script for Linux that handles wireless printing through Gmail.
 
@@ -15,7 +17,7 @@ To run the script, you need all of the following,
 2. Setup your printer using CUPS, see [instructions](https://www.linux.com/training-tutorials/add-printer-linux-cups-web-utility/).
 3. Setup a Google [API](https://developers.google.com/gmail/api) Application using the [Google Developer Console](https://console.developers.google.com/) and follow the instructions.
 4. Download the `credentials.json` file and place it in the same directory as `script.py`.
-5. Define all the optional variables (PASSWORD, SCOPE, etc.) in `script.py` (see commented codes in the script).
+5. Define the required variables (PASSWORD, SCOPES, ATTACHMENT_DIR) in `script.py` (see commented codes in the script).
 6. Set the `script.py` to run on startup, see [instructions](https://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/).
 
 
